@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/MyHttpServer.dir/src/BuiltInMiddleware.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/BuiltInMiddleware.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/Config.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/Config.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/FileServer.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/FileServer.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/HttpParser.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/HttpParser.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/HttpResponse.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/HttpResponse.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/Logger.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/Logger.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/Metrics.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/Metrics.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/MimeTypes.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/MimeTypes.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/RateLimiter.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/RateLimiter.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/Router.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/Router.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/Socket.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/Socket.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/TcpServer.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/TcpServer.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/ThreadPool.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/ThreadPool.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/TlsConnection.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/TlsConnection.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/TlsContext.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/TlsContext.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/TlsSocket.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/TlsSocket.cpp.o.d"
+  "CMakeFiles/MyHttpServer.dir/src/main.cpp.o"
+  "CMakeFiles/MyHttpServer.dir/src/main.cpp.o.d"
+  "MyHttpServer"
+  "MyHttpServer.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/MyHttpServer.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
