@@ -1,3 +1,0 @@
-/Users/monicamelkonyan/Desktop/MyHttpServer/build/CMakeFiles/MyHttpServer.dir
-/Users/monicamelkonyan/Desktop/MyHttpServer/build/CMakeFiles/edit_cache.dir
-/Users/monicamelkonyan/Desktop/MyHttpServer/build/CMakeFiles/rebuild_cache.dir
