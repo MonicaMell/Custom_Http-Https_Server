@@ -22,37 +22,28 @@ Socket::ReadSomeResult Socket::readSome(int fd, int timeoutMs) {
     tv.tv_usec = (timeoutMs % 1000) * 1000;
 
     int r = select(fd + 1, &fds, nullptr, nullptr, &tv);
-    if (r == 0) {
+    if (r <= 0) {
         rr.status = 408;
         rr.message = "Request Timeout";
         return rr;
     }
-    if (r < 0) {
-        if (errno == EINTR) {
-            rr.status = 408;
-            rr.message = "Request Timeout";
-            return rr;
-        }
-        rr.status = 500;
-        rr.message = "Internal Server Error";
+
+    char tmp[4096];
+    int n = (int)::read(fd, tmp, sizeof(tmp));
+    if (n > 0) {
+        rr.ok = true;
+        rr.data.assign(tmp, tmp + n);
         return rr;
     }
 
-    char buf[4096];
-    ssize_t n = recv(fd, buf, sizeof(buf), 0);
     if (n == 0) {
         rr.ok = true;
         rr.eof = true;
         return rr;
     }
-    if (n < 0) {
-        rr.status = 400;
-        rr.message = "Bad Request";
-        return rr;
-    }
 
-    rr.ok = true;
-    rr.data.assign(buf, buf + n);
+    rr.status = 400;
+    rr.message = "Bad Request";
     return rr;
 }
 
